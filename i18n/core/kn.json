@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Nayvik",
+			"Srf123",
 			"VASANTH S.N.",
 			"రహ్మానుద్దీన్"
 		]
@@ -14,11 +15,11 @@
 	"wminc-searchwiki-selectproject": "ಹುಡುಕಿ",
 	"wminc-searchwiki-go": "ಹೋಗು",
 	"wminc-fs-langselect-title": "ಭಾಷೆಯ ಆಯ್ಕೆ",
-	"wminc-infopage-title-p": "ವಿಕಿಪೀಡಿಯ$1",
-	"wminc-infopage-title-b": "ವಿಕಿಪುಸ್ತಕ$1",
-	"wminc-infopage-title-t": "ವಿಕ್ಷನರಿ$1",
-	"wminc-infopage-title-q": "ವಿಕಿಕೋಟ್$1",
-	"wminc-infopage-title-s": "ವಿಕಿಅಧಾರ$1",
-	"wminc-infopage-title-v": "ವಿಕಿವರ್ಸಿಟಿ$1",
-	"wminc-infopage-title-y": "ವಿಕಿವೊಯೇಜ್$1"
+	"wminc-infopage-title-p": "$1 ವಿಕಿಪೀಡಿಯ",
+	"wminc-infopage-title-b": "$1 ವಿಕಿಪುಸ್ತಕ",
+	"wminc-infopage-title-t": "$1 ವಿಕ್ಷನರಿ",
+	"wminc-infopage-title-q": "$1 ವಿಕಿಕೋಟ್",
+	"wminc-infopage-title-s": "$1 ವಿಕಿಸೋರ್ಸ್",
+	"wminc-infopage-title-v": "$1 ವಿಕಿವರ್ಸಿಟಿ",
+	"wminc-infopage-title-y": "$1 ವಿಕಿವೊಯೇಜ್"
 }
